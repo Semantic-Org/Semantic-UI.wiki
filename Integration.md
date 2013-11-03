@@ -15,4 +15,4 @@ If you have integrated it in one of these, please add it here, but maintaining a
 ## Themes
 
 - [semantic-tumblr](https://github.com/brigand/semantic-tumblr) provides a base [Tumblr](tumblr.com) theme
-- wordpress base theme (available soon)
+- [Semantic-UI Wordpress](https://github.com/ProjectCleverWeb/Semantic-UI-WordPress)
