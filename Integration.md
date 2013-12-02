@@ -9,6 +9,7 @@ If you have integrated it in one of these, please add it here, but maintaining a
 
 ## Pipelines, Ports, and Packages
 
+- [meteor-semantic-ui](https://github.com/nooitaf/meteor-semantic-ui) packages Semantic-UI for meteor
 - [semantic-ui-rails](https://github.com/nd0ut/semantic-ui-rails) packages Semantic-UI in a gem
 - [semantic-ui-sass](https://github.com/doabit/semantic-ui-sass) is a SCSS port with Compass & Rails support
 
