@@ -41,4 +41,4 @@ As the semantic documentation is updated in the english translation, you may wan
 
 ### Finishing Up
 
-Once you have your translation to a point where you believe it is ready for other eyes to see, [contact an administrator](mailto:jack@semantic-ui.com)
+Once you have your translation to a point where you believe it is ready for other eyes to see, [contact an administrator](mailto:jack@semantic-ui.com) so they can add links to your translation project from the main repository.
