@@ -6,8 +6,7 @@ If you do not have push/pull access to a translated repository, you can get star
 
 After cloning the repository you will need to clone your language's repository.
 
-For help doing this see this article:
-https://help.github.com/articles/fork-a-repo
+For help doing this [see this article](https://help.github.com/articles/fork-a-repo)
 
 All localizable documents exist in ``server/documents/``, additionally the ``README`` for the repository can be translated. 
 
