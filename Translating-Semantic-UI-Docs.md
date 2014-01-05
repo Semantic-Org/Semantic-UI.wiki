@@ -1,7 +1,3 @@
-### Starting Early
-
-If you do not have push/pull access to a translated repository, you can get started by forking the main Semantic repository. Once you gain access to the proper repository, you can push your forked repository to a new remote url (the semantic-org translation repository)
-
 ### Getting Set-up
 
 After cloning the repository you will need to clone your language's repository.
@@ -11,6 +7,10 @@ For help doing this [see this article](https://help.github.com/articles/fork-a-r
 All localizable documents exist in ``server/documents/``, additionally the ``README`` for the repository can be translated. 
 
 You can immediately begin by opening these documents and directly translating the examples.
+
+#### Starting Early
+
+> If you do not have push/pull access to a translated repository, you can get started by forking the main Semantic repository. Once you gain access to the proper repository, you can push your forked repository to a new remote url (the semantic-org translation repository)
 
 ### Seeing Changes As You Edit 
 
