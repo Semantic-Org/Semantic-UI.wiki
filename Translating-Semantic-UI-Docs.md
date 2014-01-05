@@ -1,6 +1,6 @@
 ### Gaining Access
 
-If you do not have push/pull access to a translated repository, you can get started by forking the main Semantic repository.
+If you do not have push/pull access to a translated repository, you can get started by forking the main Semantic repository. Once you gain access to the proper repository, you can push your forked repository to a new remote url (the semantic-org translation repository)
 
 ### Getting Set-up
 
