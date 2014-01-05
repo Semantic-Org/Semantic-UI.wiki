@@ -14,8 +14,7 @@ You can immediately begin by opening these documents and directly translating th
 
 ### Seeing Changes As You Edit 
 
-To view edits in the documentation as you are changing files. See the guide to setting up local documentation here:
-http://semantic-ui.com/project/development.html
+To view edits in the documentation as you are changing files. See the [guide to setting up local documentation](http://semantic-ui.com/project/development.html)
 
 You might also need to run
 ``grunt build`` once after setting up the server. This will create a version of semantic inside the documentation folder ``docs/`` that is accessible to your doc server.
