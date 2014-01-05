@@ -1,3 +1,7 @@
+### Gaining Access
+
+If you do not have push/pull access to a translated repository, you can get started by forking the main Semantic repository.
+
 ### Getting Set-up
 
 After cloning the repository you will need to clone your language's repository.
@@ -32,6 +36,10 @@ The documentation should then be accessible on the web at ``xx.semantic-ui.com``
 It is suggested to link directly to the latest package of Semantic at the main domain, for all download links inside your project ``http://www.semantic-ui.com/build/semantic.zip``. This way updates to Semantic will not be dependent on you updating your repository.
 
 You may want to remove the version number from the homepage of your documentation to avoid having to update it as changes to the version number of semantic are made.
+
+### Getting Upstream Changes
+
+As the semantic documentation is updated in the english translation, you may want to update your translation to match. An easy way to manage upstream changes is to add an additional remote server and [keep your fork up to date using this guide by Github](https://help.github.com/articles/syncing-a-fork)
 
 ### Finishing Up
 
