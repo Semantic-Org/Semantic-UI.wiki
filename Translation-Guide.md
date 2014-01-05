@@ -7,6 +7,8 @@ https://help.github.com/articles/fork-a-repo
 
 All localizable documents exist in ``server/documents/``, additionally the ``README`` for the repository can be translated. 
 
+You can immediately begin by opening these documents and directly translating the examples.
+
 ### Seeing Changes As You Edit 
 
 To view edits in the documentation as you are changing files. See the guide to setting up local documentation here:
