@@ -19,7 +19,7 @@ You might also need to run
 
 ### Deploying your code online
 
-When deploying code be sure your ``CNAME`` file refers to the domain ``xx.semantic-ui.com`` where ``xx`` is your language code, for example ``it.semantic-ui.com``. You will also need to (contact an administrator)[mailto:jack@semantic-ui.com] to make sure the DNS records are set up for your subdomain.
+When deploying code be sure your ``CNAME`` file located at ``server/files/CNAME`` refers to the domain ``xx.semantic-ui.com`` where ``xx`` is your language code, for example ``it.semantic-ui.com``. You will also need to (contact an administrator)[mailto:jack@semantic-ui.com] to make sure the DNS records are set up for your subdomain.
 
 You can deploy your translations online from the command line once everything is set-up using the (docpage ghpages plugin)[https://github.com/docpad/docpad-plugin-ghpages]
 
