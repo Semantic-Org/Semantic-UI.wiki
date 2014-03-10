@@ -17,5 +17,6 @@ If you have integrated it in one of these, please add it here, but maintaining a
 
 ## Themes
 
+- [semantic-drupal](https://drupal.org/node/2211003) provides a base theme for Semantic UI for [Drupal](http://www.drupal.org)
 - [semantic-tumblr](https://github.com/brigand/semantic-tumblr) provides a base [Tumblr](tumblr.com) theme
 - [Semantic-UI Wordpress](https://github.com/ProjectCleverWeb/Semantic-UI-WordPress)
