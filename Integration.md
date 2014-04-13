@@ -4,7 +4,7 @@ If you have integrated it in one of these, please add it here, but maintaining a
 
 ## Frameworks 
 
-
+- [Ado](https://github.com/kberov/Ado/tree/master/public/vendor/Semantic-UI) framework for web-projects on [Mojolicious(Perl)](http://mojolicio.us/) integrates Semantic UI as its default UI *(not production ready)*
 - [knockout-semantic](https://github.com/brigand/knockout-semantic) integrates with [KnockoutJS](http://knockoutjs.com/) MVVM Framework *(not production ready)*
 - [semantic-angular](https://github.com/caitp/angular-semantic) integrates with the [AngularJS](http://angularjs.org/) MVW Framework *(not production ready)*
 
