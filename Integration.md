@@ -20,3 +20,7 @@ If you have integrated it in one of these, please add it here, but maintaining a
 - [semantic-drupal](https://drupal.org/node/2211003) provides a base theme for Semantic UI for [Drupal](http://www.drupal.org)
 - [semantic-tumblr](https://github.com/brigand/semantic-tumblr) provides a base [Tumblr](tumblr.com) theme
 - [Semantic-UI Wordpress](https://github.com/ProjectCleverWeb/Semantic-UI-WordPress)
+
+## Prototyping and Mockups
+
+- [semantic-ui-kit](https://github.com/mikefats/semantic-ui-kit) is a library of Semantic-UI interface elements recreated as [Sketch 3](http://bohemiancoding.com/sketch/) symbols
