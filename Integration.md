@@ -13,6 +13,7 @@ If you have integrated it in one of these, please add it here, but maintaining a
 
 - [dart packages](http://pub.dartlang.org/packages/semantic_ui) are available for use with the [DART](http://www.dartlang.org) programming language
 - [meteor-semantic-ui](https://github.com/nooitaf/meteor-semantic-ui) packages Semantic-UI for meteor
+- [less-rails-semantic_ui](https://github.com/maxd/less-rails-semantic_ui) is a gem for Rails with Semantic-UI assets (LESS-based)
 - [semantic-ui-rails](https://github.com/nd0ut/semantic-ui-rails) packages Semantic-UI in a gem
 - [semantic-ui-sass](https://github.com/doabit/semantic-ui-sass) is a SCSS port with Compass & Rails support
 
