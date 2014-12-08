@@ -26,6 +26,8 @@ If you have integrated Semantic UI into an application, please add it here. Plea
   <dd>This is a gem for Rails with Semantic-UI assets. (LESS-based)</dd>
   <dt><a href="https://github.com/doabit/semantic-ui-sass">semantic-ui-sass</a></dt>
   <dd>This is a SCSS port with Compass &amp; Rails support.</dd>
+  <dt><a href="https://github.com/RealtyPremium/Semantic-UI-SCSS">Semantic-UI-SCSS</a></dt>
+  <dd>An SCSS port based on bootstrap-sass's converter.</dd>
 </dl>
 
 ## Themes
