@@ -11,7 +11,7 @@ If you have integrated Semantic UI into an application, please add it here. Plea
   <dd>For integration with the <a href="http://knockoutjs.com/">KnockoutJS</a> MVVM Framework. <i>(not production ready)</i></dd>
   <dt><a href="https://github.com/khaled/react-coffee-express-template">react-coffee-express-template</a></dt>
   <dd>This is not really a framework, but a web app development template that uses <a href="https://facebook.github.io/react/">React</a> and Semantic-UI for the front end.</dd>
-  <dt><a href="https://github.com/caitp/angular-semantic">AngularSemantic</a></dt>
+  <dt><a href="https://github.com/semantic-org/semantic-ui-angular">AngularSemantic</a></dt>
   <dd>Integrates Semantic UI with the <a href="http://angularjs.org/">AngularJS</a> MVW Framework. <i>(not production ready)</i></dd>
   <dt><a href="https://github.com/Semantic-Org/Semantic-UI-Ember">Semantic-UI-Ember</a></dt>
   <dd>Official Semantic UI Integration for <a href="http://emberjs.com">Ember.js</a> <i>(not production ready)</i></dd>
