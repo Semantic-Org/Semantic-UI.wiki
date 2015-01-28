@@ -12,11 +12,13 @@ In addition in this menu you can leave comments for other translators.
 
 If you are unsure of a translation, save it but don't mark it as "reviewed". 
 
-I advise to try translating the most important strings first like the homepage headings, and the UI definition names, before going too far into other page text.
+### What To Translate
 
-One other note. There may be strings in the translation dictionary which are out of date, each new piece of text content must be individually accepted or ignored, so I recommend only translating strings visible in the site, or listed in the "content" of the page. If you see something important that you can't translate, feel free to shoot me an e-mail so I can fix it.
+I advise to try translating the most important strings first like the homepage headings, and the UI definition names, before going too far into other page text. The best way to translate is using the Live editor where each string can be seen in the context of its usage.
 
-The goal is to try to distribute the translations between as many people as possible, to lessen the burden on any individual, so if you don't have much time available that's ok! Every little bit counts!
+### Disabled Strings
+
+Not all content may be available in Transifex. Changes to the documentation have to be manually imported into Transifex by a project administrator. If you see a text string which is unclickable [please email me](mailto:jack@semantic-ui.com) and I can help add it. 
 
 ### Adding Languages
 
