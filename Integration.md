@@ -35,7 +35,7 @@ If you have integrated Semantic UI into an application, please add it here. Plea
 ## Themes
 
 <dl>
-  <dt><a href="https://drupal.org/node/2211003">semantic-drupal</a></dt>
+  <dt><a href="https://www.drupal.org/project/semanticui">Semantic UI for Drupal</a></dt>
   <dd>Provides a base theme for Semantic UI for <a href="http://www.drupal.org">Drupal</a>.</dd>
   <dt><a href="https://github.com/brigand/semantic-tumblr">Semantic-Tumblr</a></dt>
   <dd>Provides a base <a href="tumblr.com">Tumblr</a> theme.</dd>
