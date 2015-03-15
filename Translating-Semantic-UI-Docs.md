@@ -10,11 +10,11 @@ After registering, you should be able to start translating using the "Live" butt
 
 --------------------------------------------
 
-Transifex Live is an editor that lets you translate strings while browsing through the contents of the site, so you can understand the context of each text string. ![Context]
+Transifex Live is an editor that lets you translate strings while browsing through the contents of the site, so you can understand the context of each text string. ![Context](https://dl.dropboxusercontent.com/u/2657007/translate1.jpg)
 
 --------------------------------------------
 
-(https://dl.dropboxusercontent.com/u/2657007/translate1.jpg) Hovering over a string will bring up a toolbar for translation, clicking the pencil will bring up a sidebar. 
+Hovering over a string will bring up a toolbar for translation, clicking the pencil will bring up a sidebar. 
 
 --------------------------------------------
 ![Translation Toolbar](https://dl.dropboxusercontent.com/u/2657007/translate2.jpg) 
