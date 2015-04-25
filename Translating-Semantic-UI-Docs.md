@@ -2,7 +2,7 @@
 
 You can sign up for our project translation at the project [translation hub on Transifex](https://www.transifex.com/projects/p/semantic-ui-docs/)
 
-We use Transifex to coordinate between multiple developers who've decided to contribute time to help with Semantic translations. Its really helpful and completely free for open source
+We use Transifex to coordinate between multiple developers who've decided to contribute time to help with Semantic translations. It's really helpful and completely free for open source projects.
 
 ### Translation Process
 
