@@ -11,6 +11,8 @@ If you have integrated Semantic UI into an application, please add it here. Plea
   <dd>For integration with the <a href="http://knockoutjs.com/">KnockoutJS</a> MVVM Framework. <i>(not production ready)</i></dd>
   <dt><a href="https://github.com/Project-CleverWeb/LastAutoIndex">LastAutoIndex</a></dt>
   <dd>A replacement for Apache's default auto indexer that uses Semantic UI by default for its theme and dashboard.</dd>
+  <dt><a href="https://github.com/vikeri/om-semantic">om-semantic</a></dt>
+  <dd>Semantic UI components implemented in ClojureScript for the react interface <a href="https://github.com/omcljs/om">om</a>.</dd>
   <dt><a href="https://github.com/khaled/react-express-template">react-express-template</a></dt>
   <dd>An Express+Node.js based web app development template that uses <a href="https://facebook.github.io/react/">React</a> and Semantic-UI for the front end.</dd>
   <dt><a href="https://github.com/semantic-org/semantic-ui-angular">AngularSemantic</a></dt>
