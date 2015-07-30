@@ -3,10 +3,10 @@ Installing Semantic
 {TODO: sidebar: Getting to know Gulp}
 
 When setup is complete you'll find a set of folders:
--semantic
---dist
---src
---tasks
+|semantic
+|--dist
+|--src
+|--tasks
 
 `dist` is the output file for gulp build tasks. Don't make modifications to the files in `dist` your changes will be overwritten by the gulp build process.
 
