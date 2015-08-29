@@ -6,3 +6,4 @@ A few places we know of that use Semantic UI? Know more, add them.
 - https://www.meteorcasts.net/ep/7
 - http://www.projecttalk.io/
 - http://www.berlin-circus-festival.de/
+- https://sundi3yansyah.herokuapp.com/
