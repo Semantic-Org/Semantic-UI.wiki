@@ -8,3 +8,6 @@ A few places we know of that use Semantic UI? Know more, add them.
 - http://www.berlin-circus-festival.de/
 - https://sundi3yansyah.herokuapp.com/
 - https://libscode.com/
+- http://tinger.herokuapp.com/ (Chinese)
+- http://piaofang.newnil.com/ （Chinese)
+- http://miclle.com/ (Chinese)
