@@ -18,7 +18,10 @@ If you have integrated Semantic UI into an application, please add it here. Plea
   <dt><a href="https://github.com/semantic-org/semantic-ui-angular">AngularSemantic</a></dt>
   <dd>Integrates Semantic UI with the <a href="http://angularjs.org/">AngularJS</a> MVW Framework. <i>(not production ready)</i></dd>
   <dt><a href="https://github.com/Semantic-Org/Semantic-UI-Ember">Semantic-UI-Ember</a></dt>
-  <dd>Official Semantic UI Integration for <a href="http://emberjs.com">Ember.js</a> <i>(not production ready)</i></dd>
+  <dd>Official Semantic UI Integration for <a href="http://emberjs.com">Ember.js</a> <i>(not production ready)
+  <dt><a href="https://github.com/wecatch/ember-semantic-ui">Ember-Semantic-Ui</a></dt>
+  <dd>Unofficial Semantic UI Integration for <a href="http://emberjs.com">Ember.js</a> <i>(not production ready)
+</i></dd>
 </dl>
 
 ## Pipelines, Ports, and Packages
