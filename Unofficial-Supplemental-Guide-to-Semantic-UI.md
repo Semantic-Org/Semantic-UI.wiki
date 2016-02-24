@@ -21,6 +21,6 @@ Semantic UI includes a default set of common web components including buttons, f
 
 Semantic UI components can be modified in several ways. 
 
-[ ] - TODO: sidebar: Getting to know Gulp
-[ ] - TODO: explain inheritance model
-[ ] - TODO: explain how to create custom/sub-themes
+- [ ] TODO: sidebar: Getting to know Gulp
+- [ ] TODO: explain inheritance model
+- [ ] TODO: explain how to create custom/sub-themes
