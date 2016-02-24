@@ -1,7 +1,5 @@
 # Installing Semantic
 
-{TODO: sidebar: Getting to know Gulp}
-
 When setup is complete you'll find a set of folders:
 ```
 |semantic
@@ -21,4 +19,8 @@ When setup is complete you'll find a set of folders:
 
 Semantic UI includes a default set of common web components including buttons, forms, sliders, tables, etc. Although you designer can certainly create new components from scratch, it's often faster and easier to modify one of the default components to look or behave as you would prefer.
 
-Semantic UI components can be modified in several ways. TODO: explain inheritance model
+Semantic UI components can be modified in several ways. 
+
+[ ] - TODO: sidebar: Getting to know Gulp
+[ ] - TODO: explain inheritance model
+[ ] - TODO: explain how to create custom/sub-themes
