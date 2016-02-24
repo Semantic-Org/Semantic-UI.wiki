@@ -10,11 +10,11 @@ When setup is complete you'll find a set of folders:
 |--tasks
 ```
 
-`**dist**` is the output file for gulp build tasks. Don't make modifications to the files in `dist` your changes will be overwritten by the gulp build process.
+`dist` is the output file for gulp build tasks. Don't make modifications to the files in `dist` your changes will be overwritten by the gulp build process.
 
-`**src**` is where all the design source files are stored. {TODO explain definitions, site and themes}
+`src` is where all the design source files are stored. {TODO explain definitions, site and themes}
 
-`**tasks**` is where gulp tasks are defined and configured. If the installation was successful, you can safely ignore this folder too.
+`tasks` is where gulp tasks are defined and configured. If the installation was successful, you can safely ignore this folder too.
 
 
 ## Theming Guide
