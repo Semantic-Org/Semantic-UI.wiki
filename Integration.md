@@ -7,8 +7,6 @@ If you have integrated Semantic UI into an application, please add it here. Plea
 <dl>
   <dt><a href="https://github.com/kberov/Ado">Ado</a></dt>
   <dd>A framework for web-projects that is based on <a href="http://mojolicio.us/">Mojolicious(Perl)</a> that integrates Semantic UI as its default UI. <i>(not production ready)</i></dd>
-  <dt><a href="https://github.com/brigand/knockout-semantic">knockout-semantic</a></dt>
-  <dd>For integration with the <a href="http://knockoutjs.com/">KnockoutJS</a> MVVM Framework. <i>(not production ready)</i></dd>
   <dt><a href="https://github.com/Project-CleverWeb/LastAutoIndex">LastAutoIndex</a></dt>
   <dd>A replacement for Apache's default auto indexer that uses Semantic UI by default for its theme and dashboard.</dd>
   <dt><a href="https://github.com/vikeri/om-semantic">om-semantic</a></dt>
