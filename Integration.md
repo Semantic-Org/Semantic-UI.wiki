@@ -4,8 +4,9 @@ If you have integrated Semantic UI into an application, please add it here. Plea
 
 ## Sample Layouts
 <dl>
-  <dt>GitHub Mimic [Repo](https://github.com/Semantic-Org/example-github) [Demo](http://semantic-org.github.io/example-github/) **Note - the demo looks very similar to github but is not github**
-  <dt>Simple Product Page [Repo](https://github.com/Neverexplored/Semantic-UI-Templates) * [Demo](http://jsfiddle.net/dsgnr/efp8z6Ln/335/embedded/result)</dt>
+  <dt><a href="https://github.com/Semantic-Org/example-github">GitHub Example</a> <a href="http://semantic-org.github.io/example-github/">(Demo)</a></dt>
+  <dd>This example shows theming an exact duplicate of GitHub repo page with Semantic UI. Click the paint icon button to modify the theme.</dd>
+  <dt><a href="https://github.com/Neverexplored/Semantic-UI-Templates">Designr's Templates</a> <a href="http://jsfiddle.net/dsgnr/efp8z6Ln/335/embedded/result">(Demo)</a></dt>
 </dl>
 
 ## Frameworks
