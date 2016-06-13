@@ -2,6 +2,12 @@ This page keeps track of where Semantic-UI is being integrated in various applic
 
 If you have integrated Semantic UI into an application, please add it here. Please maintain the alphabetic order within each section.
 
+## Sample Layouts
+<dl>
+  <dt>GitHub Mimic [Repo](https://github.com/Semantic-Org/example-github) [Demo](http://semantic-org.github.io/example-github/) **Note - the demo looks very similar to github but is not github**
+  <dt>Simple Product Page [Repo](https://github.com/Neverexplored/Semantic-UI-Templates) * [Demo](http://jsfiddle.net/dsgnr/efp8z6Ln/335/embedded/result)</dt>
+</dl>
+
 ## Frameworks
 
 <dl>
