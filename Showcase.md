@@ -9,6 +9,7 @@ A few places we know of that use Semantic UI? Know more, add them.
 - https://libscode.com/
 - http://tinger.herokuapp.com/ (Chinese)
 - http://piaofang.newnil.com/ （Chinese)
+- https://git.oschina.net/ (Chinese)
 - http://miclle.com/ (Chinese)
 - [JSON Viewer](http://www.jsondata.ninja)
 - [https://www.snapchat.com](https://www.snapchat.com)
