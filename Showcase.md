@@ -14,3 +14,4 @@ A few places we know of that use Semantic UI? Know more, add them.
 - [JSON Viewer](http://www.jsondata.ninja)
 - [https://www.snapchat.com](https://www.snapchat.com)
 - [https://codility.com](https://codility.com)
+- [The Consulting Group at Virginia Tech](http://www.vtconsultinggroup.org/home/)
