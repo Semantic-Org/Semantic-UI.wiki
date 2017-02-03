@@ -16,6 +16,6 @@ A few places we know of that use Semantic UI? Know more, add them.
 - [https://codility.com](https://codility.com)
 - [The Consulting Group at Virginia Tech](http://www.vtconsultinggroup.org/home/)
 - [7th Computing Week of the Federal University of São Carlos](https://secompufscar.com.br) (Brazilian Portuguese)
+- https://www.sgconline.com.br/ (Brazilian Portuguese)
 - https://www.geschenke24.at/ (German)
 - [BYR-Navi](http://byr123.irockbunny.com/) (Chinese)
-- https://www.sgconline.com.br/ (Portuguese Brazil)
