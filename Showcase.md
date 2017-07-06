@@ -19,4 +19,4 @@ A few places we know of that use Semantic UI? Know more, add them.
 - https://www.sgconline.com.br/ (Brazilian Portuguese)
 - https://www.geschenke24.at/ (German)
 - [BYR-Navi](http://byr123.irockbunny.com/) (Chinese)
-- https://bismalabs.co.id/
+- https://www.bismalabs.co.id/
