@@ -1,4 +1,5 @@
 A few places we know of that use Semantic UI? Know more, add them.
+- https://www.thehiring.co
 - https://stocks4grab.com
 - https://www.devcasts.io/
 - http://www.truesemantic.com/
