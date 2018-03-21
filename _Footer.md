@@ -1,1 +1,1 @@
-Ao passar o mouse em cima o painel se moverá e clicando em cima ativa a barra lateral.
+Ao passar o mouse em cima o painel se moverá e clicando ativa a barra lateral.
