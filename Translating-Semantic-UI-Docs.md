@@ -1,4 +1,4 @@
 
 --------------------------------------------
 
-Наведение мыши приведет панель в движение, клик активирует боковую панель.
+Passando il mouse, il pannello si sposterà, quindi si attiva la barra laterale.
