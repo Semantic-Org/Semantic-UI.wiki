@@ -6,18 +6,18 @@ We use Transifex to coordinate between multiple developers who've decided to con
 
 ### Translation Process
 
-After registering, you should be able to start translating using the "Live" button shown here ![Live Button](https://dl.dropboxusercontent.com/u/2657007/translate0.jpg)
+After registering, you should be able to start translating using the "Live" button.
 
 --------------------------------------------
 
-Transifex Live is an editor that lets you translate strings while browsing through the contents of the site, so you can understand the context of each text string. ![Context](https://dl.dropboxusercontent.com/u/2657007/translate1.jpg)
+Transifex Live is an editor that lets you translate strings while browsing through the contents of the site, so you can understand the context of each text string.
 
 --------------------------------------------
 
 Hovering over a string will bring up a toolbar for translation, clicking the pencil will bring up a sidebar. 
 
 --------------------------------------------
-![Translation Toolbar](https://dl.dropboxusercontent.com/u/2657007/translate2.jpg) 
+### Translation Toolbar
 
 In addition in this menu you can leave comments for other translators. 
 
