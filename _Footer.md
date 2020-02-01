@@ -1,1 +1,1 @@
-Ao passar o mouse em cima o painel se moverá e clicando ativa a barra lateral.
+Fareyi panelin üzerine getirdiğinizde hareket ettirilir ve tıklandığında kenar çubuğu etkinleştirilir.
