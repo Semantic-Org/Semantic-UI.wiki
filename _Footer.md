@@ -1,1 +1,1 @@
-Cuando mueve el mouse sobre el panel, se mueve y al hacer clic en él se activa la barra lateral.
+Khi bạn di chuyển chuột qua bảng điều khiển, nó sẽ di chuyển và nhấp vào nó sẽ kích hoạt thanh bên.
