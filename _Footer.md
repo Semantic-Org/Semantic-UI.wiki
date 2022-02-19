@@ -1,1 +1,1 @@
-Khi bạn di chuyển chuột qua bảng điều khiển, nó sẽ di chuyển và nhấp vào nó sẽ kích hoạt thanh bên.
+Semantic- UI! مرحبًا بكم في موقع ويكي
